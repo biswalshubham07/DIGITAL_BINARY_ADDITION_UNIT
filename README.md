@@ -19,10 +19,10 @@ A combinational **1-Bit Digital Binary Addition Unit (Full Adder)** designed in 
 
 | Sl. No. | Student Name | Registration No. | Assigned Role & Contributions |
 | :---: | :--- | :---: | :--- |
-| **1** | **Ipsita Mohaptra** | `25E113C94` | Logic Design, Truth Table, Boolean Derivation & Report Documentation |
-| **2** | **Shubham Biswal** | `25E102B98` | Verilog HDL Implementation (`full_adder.v`), Output-Enable Integration & Code Review |
+| **1** | **Ipsita Mohapatra** | `25E113C94` | Logic Design, Truth Table, Boolean Derivation & Report Documentation |
+| **2** | **Shubham Biswal** | `25E102B98` | Verilog HDL Implementation (`full_adder.v`),GPIO Pin Mapping, Output-Enable Integration & Code Review,Breadboard Testing.|
 | **3** | **Dibyaranjan Moharana** | `25E113D39` | Exhaustive 8-State Testbench Simulation, Waveform Capture & Verification Records |
-| **4** | **Aryaman Dash** | `25E104B12` | ForgeFPGA Integration, GPIO Pin Mapping, Breadboard Testing & Report Coordination |
+| **4** | **Aryaman Dash** | `25E104B12` | ForgeFPGA Integration, Breadboard Testing & Report Coordination |
 
 * **Course:** FPGA Programming for IoT (`CSE 2596`) — Academic Session `2026–27`
 * **Faculty Mentors:** Dr. Biswaranjan Swain & Dr. Anindita Chakraborty
