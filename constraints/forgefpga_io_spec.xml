@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exact I/O Planner pin constraints extracted from fpga_project/fulladder.ffpga (Renesas SLG47910V ForgeFPGA) -->
+<io-spec-tool>
+            <records filter="16">
+                <record id="IOB_t[0:0]_xy[0:24]_out0">
+                    <port-name>cout</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[0:24]_out1">
+                    <port-name>cout_oe</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[0:6]_in0">
+                    <port-name>cin</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[0:7]_out0">
+                    <port-name>sum</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[0:7]_out1">
+                    <port-name>sum_oe</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[31:4]_in0">
+                    <port-name>b</port-name>
+                </record>
+                <record id="IOB_t[0:0]_xy[31:5]_in0">
+                    <port-name>a</port-name>
+                </record>
+            </records>
+        </io-spec-tool>
+        

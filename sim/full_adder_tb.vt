@@ -1,0 +1,68 @@
+// =============================================================================
+// Testbench: Exhaustive 8-State Self-Checking Testbench for 1-Bit Full Adder
+// Course   : CSE 2596 — FPGA Programming for IoT (Section 25E1L1, Group 05)
+// Platform : Vicharak Shrike-Lite FPGA (Renesas ForgeFPGA SLG47910V)
+// =============================================================================
+`timescale 1ns / 1ps
+
+module full_adder_tb;
+
+    // Testbench signals
+    reg  a;
+    reg  b;
+    reg  cin;
+    wire sum;
+    wire sum_oe;
+    wire cout;
+    wire cout_oe;
+
+    integer i;
+    reg exp_sum;
+    reg exp_cout;
+    integer errors = 0;
+
+    // Instantiate the Unit Under Test (UUT)
+    full_adder uut (
+        .a       (a),
+        .b       (b),
+        .cin     (cin),
+        .sum     (sum),
+        .sum_oe  (sum_oe),
+        .cout    (cout),
+        .cout_oe (cout_oe)
+    );
+
+    initial begin
+        // Required for GTKWave waveform viewing in ForgeFPGA Workshop / Icarus Verilog
+        $dumpfile("full_adder_tb.vcd");
+        $dumpvars(0, full_adder_tb);
+
+        $display("Time(ns) | a b cin | sum cout | sum_oe cout_oe | Status");
+        $display("---------+---------+----------+----------------+-------");
+
+        // Apply all 8 possible binary input combinations (000 to 111)
+        for (i = 0; i < 8; i = i + 1) begin
+            {a, b, cin} = i[2:0];
+            #10;
+            {exp_cout, exp_sum} = a + b + cin;
+
+            if (sum !== exp_sum || cout !== exp_cout ||
+                sum_oe !== 1'b1 || cout_oe !== 1'b1) begin
+                $display("%7t  | %b %b  %b  |  %b   %b   |   %b       %b    | FAIL",
+                         $time, a, b, cin, sum, cout, sum_oe, cout_oe);
+                errors = errors + 1;
+            end else begin
+                $display("%7t  | %b %b  %b  |  %b   %b   |   %b       %b    | PASS",
+                         $time, a, b, cin, sum, cout, sum_oe, cout_oe);
+            end
+        end
+
+        if (errors == 0)
+            $display("VERIFICATION SUMMARY: ALL 8/8 STATES PASSED (0 ERRORS).");
+        else
+            $display("VERIFICATION SUMMARY: %0d ERROR(S) DETECTED.", errors);
+
+        $finish;
+    end
+
+endmodule

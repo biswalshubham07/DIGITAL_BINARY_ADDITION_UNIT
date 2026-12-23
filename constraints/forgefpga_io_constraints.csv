@@ -1,0 +1,8 @@
+Signal_Name,Direction,Shrike_Lite_Pin,ForgeFPGA_Pad,Package_Pin,IOB_Constraint_ID,External_Hardware_Connection
+a,Input,F17,GPIO17_IN,PIN 8,IOB_t[0:0]_xy[31:5]_in0,Push Button 1 (Input A) + pull-down resistor
+b,Input,F18,GPIO18_IN,PIN 9,IOB_t[0:0]_xy[31:4]_in0,Push Button 2 (Input B) + pull-down resistor
+cin,Input,F0,GPIO0_IN,PIN 13,IOB_t[0:0]_xy[0:6]_in0,Push Button 3 (Carry-In Cin) + pull-down resistor
+sum,Output,F1,GPIO1_OUT,PIN 14,IOB_t[0:0]_xy[0:7]_out0,330 Ohm current-limiting resistor -> Green LED (Sum)
+sum_oe,Output_OE,F1,GPIO1_OE,PIN 14,IOB_t[0:0]_xy[0:7]_out1,Constant 1'b1 (Active-HIGH output buffer enable)
+cout,Output,F7,GPIO7_OUT,PIN 20,IOB_t[0:0]_xy[0:24]_out0,330 Ohm current-limiting resistor -> Red LED (Cout)
+cout_oe,Output_OE,F7,GPIO7_OE,PIN 20,IOB_t[0:0]_xy[0:24]_out1,Constant 1'b1 (Active-HIGH output buffer enable)
