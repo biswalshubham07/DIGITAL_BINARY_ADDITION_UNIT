@@ -11,7 +11,7 @@ A combinational **1-Bit Digital Binary Addition Unit (Full Adder)** designed in 
 
 ## Video Demonstration
 
-> **YouTube Demo Link:** `[INSERT YOUR UNLISTED YOUTUBE VIDEO LINK HERE]` *(Replace this placeholder with your 3–5 minute YouTube hardware demonstration URL before final submission.)*
+> **YouTube Demo Link:** `[https://youtu.be/Xj8rgLx8apU?si=ENyW4fDKR0DmW5cf]
 
 ---
 
